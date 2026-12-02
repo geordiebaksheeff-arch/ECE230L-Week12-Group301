@@ -1,8 +1,8 @@
 module top(
-    input sw, // w
-    output [9:0] led, // see IO table
-    input btnC, // clk
-    input btnU // reset
+    input sw,
+    output [9:0] led,
+    input btnC, 
+    input btnU 
 );
 
   wire one_hot_z;
