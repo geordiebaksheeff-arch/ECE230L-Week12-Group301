@@ -12,7 +12,7 @@ In this lab, you’ve learned about One Hot and Binary state machines and how to
 | Question 3 | Your answers to the question | 25% |
 
 ## Name
-Geordie Baksheeff
+Geordie Baksheeff and Erick Beltran
 ## Summary
 
 Learning how to implement one hot and binary encoded state machines
